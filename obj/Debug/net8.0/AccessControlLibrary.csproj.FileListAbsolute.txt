@@ -1,0 +1,11 @@
+C:\Users\Хранитель семени\source\repos\AccessControlLibrary\AccessControlLibrary\bin\Debug\net8.0\AccessControlLibrary.deps.json
+C:\Users\Хранитель семени\source\repos\AccessControlLibrary\AccessControlLibrary\bin\Debug\net8.0\AccessControlLibrary.dll
+C:\Users\Хранитель семени\source\repos\AccessControlLibrary\AccessControlLibrary\bin\Debug\net8.0\AccessControlLibrary.pdb
+C:\Users\Хранитель семени\source\repos\AccessControlLibrary\AccessControlLibrary\obj\Debug\net8.0\AccessControlLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Хранитель семени\source\repos\AccessControlLibrary\AccessControlLibrary\obj\Debug\net8.0\AccessControlLibrary.AssemblyInfoInputs.cache
+C:\Users\Хранитель семени\source\repos\AccessControlLibrary\AccessControlLibrary\obj\Debug\net8.0\AccessControlLibrary.AssemblyInfo.cs
+C:\Users\Хранитель семени\source\repos\AccessControlLibrary\AccessControlLibrary\obj\Debug\net8.0\AccessControlLibrary.csproj.CoreCompileInputs.cache
+C:\Users\Хранитель семени\source\repos\AccessControlLibrary\AccessControlLibrary\obj\Debug\net8.0\AccessControlLibrary.dll
+C:\Users\Хранитель семени\source\repos\AccessControlLibrary\AccessControlLibrary\obj\Debug\net8.0\refint\AccessControlLibrary.dll
+C:\Users\Хранитель семени\source\repos\AccessControlLibrary\AccessControlLibrary\obj\Debug\net8.0\AccessControlLibrary.pdb
+C:\Users\Хранитель семени\source\repos\AccessControlLibrary\AccessControlLibrary\obj\Debug\net8.0\ref\AccessControlLibrary.dll
